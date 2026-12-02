@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAFE BAFROST — Hinjawadi, Pune | Coffee, sandwiches & late-night bites</title>
+<meta name="description" content="A 4.9-rated coffee shop in Hinjawadi Phase 1, with 253 Google reviews.">
+<style>
+:root{--bg:#faf6f0;--surface:#fff;--ink:#241f1a;--muted:#6d655c;--accent:#3f2a1d;--accent2:#8a5a34;--line:#e7e0d5;--r:14px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.68;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header.hero{padding:92px 0 70px;text-align:center;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#fdfaf4,#f0e6d6)}
+.badge{display:inline-block;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);border:1px solid var(--line);background:#fff;padding:8px 16px;border-radius:100px}
+header.hero h1{font-size:clamp(2.1rem,6.4vw,3.5rem);font-weight:400;letter-spacing:-.015em;margin:22px 0 10px;line-height:1.1}
+header.hero .sub{font-size:1.05rem;color:var(--muted);max-width:620px;margin:0 auto}
+.rating{margin-top:20px;font-size:.9rem;color:var(--muted);letter-spacing:.03em}
+.stars{color:var(--accent2);letter-spacing:.12em}
+.cta-row{margin-top:30px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 26px;border-radius:var(--r);font-size:.74rem;letter-spacing:.11em;text-transform:uppercase;text-decoration:none;transition:.2s}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent2)}
+.btn-ghost{border:1px solid var(--ink);color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:#fff}
+.btn-wa{background:#25D366;color:#08340f}
+section{padding:62px 0}
+.kicker{font-size:.66rem;letter-spacing:.19em;text-transform:uppercase;color:var(--accent2);margin-bottom:10px}
+h2{font-weight:400;font-size:clamp(1.55rem,3.5vw,2.05rem);margin-bottom:10px;letter-spacing:-.01em}
+.lead{color:var(--muted);max-width:660px;margin-bottom:34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(238px,1fr));gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.card h3{font-weight:400;font-size:1.04rem;margin-bottom:6px}
+.card p{color:var(--muted);font-size:.93rem}
+.alt{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+@media(max-width:780px){.two-col{grid-template-columns:1fr;gap:28px}}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.tile{aspect-ratio:4/3;border-radius:var(--r);display:flex;align-items:flex-end;padding:14px;color:#fff;font-size:.64rem;letter-spacing:.13em;text-transform:uppercase}
+.t1{background:linear-gradient(150deg,#7a4a2b,#a8703f)}.t2{background:linear-gradient(150deg,#a8703f,#7a4a2b)}
+.t3{background:linear-gradient(150deg,#7a4a2b,#c9a27c)}.t4{background:linear-gradient(150deg,#c9a27c,#7a4a2b)}
+.t5{background:linear-gradient(150deg,#a8703f,#c9a27c)}.t6{background:linear-gradient(150deg,#c9a27c,#a8703f)}
+.rate-block{display:flex;gap:26px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:26px;flex-wrap:wrap}
+.rate-num{font-size:2.9rem;line-height:1;font-weight:300;color:var(--accent)}
+.rate-meta{color:var(--muted);font-size:.9rem;margin-top:6px}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:26px}
+blockquote{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent2);border-radius:10px;padding:20px;font-size:.92rem;color:var(--ink)}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+table.hours{width:100%;border-collapse:collapse;margin-bottom:26px}
+table.hours td{padding:10px 0;border-bottom:1px solid var(--line);font-size:.93rem}
+table.hours td:last-child{text-align:right;color:var(--muted)}
+dl.info{font-size:.93rem}
+dl.info dt{font-size:.64rem;letter-spacing:.15em;text-transform:uppercase;color:var(--accent2);margin-top:16px}
+dl.info dd{color:var(--ink)}
+dl.info a{color:var(--accent)}
+form{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+form label{display:block;font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent2);margin-bottom:6px}
+form div{margin-bottom:16px}
+input,select,textarea{width:100%;padding:12px;border:1px solid var(--line);border-radius:9px;font-family:inherit;font-size:.92rem;background:var(--bg);color:var(--ink)}
+form button{width:100%;padding:14px;border:none;border-radius:9px;background:var(--accent);color:#fff;font-size:.74rem;letter-spacing:.11em;text-transform:uppercase;cursor:pointer;font-family:inherit}
+form button:hover{background:var(--accent2)}
+.demo-note{font-size:.78rem;color:var(--muted);margin-top:20px;padding-top:14px;border-top:1px dashed var(--line)}
+footer{padding:44px 0;border-top:1px solid var(--line);font-size:.86rem;color:var(--muted)}
+footer strong{color:var(--ink);font-weight:500}
+footer a{color:var(--accent)}
+.wa-float{position:fixed;right:18px;bottom:18px;background:#25D366;color:#08340f;text-decoration:none;padding:13px 18px;border-radius:100px;font-size:.8rem;font-weight:600;box-shadow:0 8px 22px rgba(0,0,0,.18);z-index:50}
+@media(max-width:520px){.wa-float{padding:12px 16px;font-size:.76rem}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="badge">Hinjawadi Phase 1 &middot; Pune</span>
+    <h1>CAFE BAFROST</h1>
+    <p class="sub">A 4.9-rated coffee shop in Hinjawadi Phase 1, with 253 Google reviews.</p>
+    <p class="rating"><span class="stars">★★★★★</span> &nbsp;4.9 on Google &middot; 253 reviews</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="tel:+919325852152">Call the cafe</a>
+      <a class="btn btn-wa" href="https://wa.me/919325852152?text=Hi%20CAFE%20BAFROST%2C%20I%20found%20your%20listing%20on%20Google%20and%20would%20like%20to%20ask%20about%20your%20menu.">WhatsApp</a>
+      <a class="btn btn-ghost" href="#book">Ask about the menu</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <p class="kicker">Welcome</p>
+    <h2>Coffee and quick bites in Hinjawadi</h2>
+    <p class="lead">CAFE BAFROST sits in the Rajiv Gandhi Infotech Park in Hinjawadi Phase 1, inside a food court with plenty of seating and other options around it. The shop holds a 4.9 average across 253 Google reviews, and reviewers keep mentioning the coffee, the fries and sandwiches, and how affordable the menu is. It is open until midnight every day, which makes it a late option in the park.</p>
+    <div class="grid">
+      <div class="card"><h3>Where it is</h3><p>Rajiv Gandhi Infotech Park, Mukai Nagar, Phase 1, Hinjawadi, Pune 411057.</p></div>
+      <div class="card"><h3>Opening hours</h3><p>Open every day, 11 AM to 12 AM.</p></div>
+      <div class="card"><h3>Google rating</h3><p>4.9 out of 5 across 253 Google reviews.</p></div>
+      <div class="card"><h3>What reviewers note</h3><p>Budget-friendly pricing, friendly owner, and clean, quick service.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <p class="kicker">The menu</p>
+    <h2>What people order</h2>
+    <p class="lead">Drawn from the items reviewers mention most often on the Google listing.</p>
+    <div class="grid">
+      <div class="card"><h3>Hot and cold coffee</h3><p>The most mentioned item. Reviewers call the coffee refreshing and well priced.</p></div>
+      <div class="card"><h3>Fries</h3><p>A repeat order in reviews, described as tasty and freshly made.</p></div>
+      <div class="card"><h3>Sandwiches</h3><p>Called out for good quality ingredients.</p></div>
+      <div class="card"><h3>Pizza</h3><p>Ordered often, and singled out in recent reviews.</p></div>
+      <div class="card"><h3>Maggi</h3><p>A quick-snack staple that reviewers mention by name.</p></div>
+      <div class="card"><h3>Combo options</h3><p>Reviewers note the combos as good value for money.</p></div>
+    </div>
+    <p class="demo-note">Menu highlights come from public reviews. Add your own menu and prices and this section goes live.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="kicker">Inside</p>
+    <h2>A look around</h2>
+    <p class="lead">The counter, the seating and the food court at Rajiv Gandhi Infotech Park.</p>
+    <div class="gallery">
+      <div class="tile t1">The counter</div>
+      <div class="tile t2">Cold coffee</div>
+      <div class="tile t3">Sandwich</div>
+      <div class="tile t4">Fries</div>
+      <div class="tile t5">Food court</div>
+      <div class="tile t6">Late evening</div>
+    </div>
+    <p class="demo-note">Photo panels are placeholders. Real photographs can be dropped in before this page goes live.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <p class="kicker">Reputation</p>
+    <h2>What Google says</h2>
+    <p class="lead">No invented testimonials. These are real, publicly visible Google reviews, quoted as written.</p>
+    <div class="rate-block">
+      <div class="rate-num">4.9</div>
+      <div>
+        <div class="stars" style="font-size:1.1rem">★★★★★</div>
+        <div class="rate-meta">253 Google reviews &middot; Hinjawadi, Pune<br>Average rating as currently shown on the business's Google listing.</div>
+      </div>
+    </div>
+    <div class="quotes">
+      <blockquote>Food and service is fantastic, it is a must try. Their cold coffee especially is amazing and the owner is very kind too.<cite>Sayali Satav &middot; Google review</cite></blockquote>
+      <blockquote>Great place for a quick snack! The outlet is located in a spacious food court, which is especially convenient if you are visiting with a group.<cite>Anant Raswe &middot; Google review</cite></blockquote>
+      <blockquote>The coffee tastes really good and the prices are very budget-friendly.<cite>Google reviewer &middot; Google review</cite></blockquote>
+    </div>
+    <p class="demo-note">Quotes are from public Google reviews. More can be added straight from your profile once you approve them.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap two-col">
+    <div>
+      <p class="kicker">Find us</p>
+      <h2>Timings &amp; location</h2>
+      <table class="hours">
+        <tr><td>Monday to Sunday</td><td>11 AM – 12 AM</td></tr>
+        <tr><td>Type</td><td>Coffee shop, food court</td></tr>
+        <tr><td>Neighbourhood</td><td>Hinjawadi Phase 1, Pune</td></tr>
+      </table>
+      <dl class="info">
+        <dt>Address</dt>
+        <dd>HPWM+GFF, Mukai Nagar, Phase 1, Rajiv Gandhi Infotech Park, Hinjawadi, Maharashtra 411057</dd>
+        <dt>Phone</dt>
+        <dd><a href="tel:+919325852152">+91 93258 52152</a></dd>
+        <dt>Google rating</dt>
+        <dd>4.9 on Google &middot; 253 reviews</dd>
+      </dl>
+      <p class="demo-note">Hours and details are as currently listed publicly. Please call to confirm before travelling.</p>
+    </div>
+    <form id="book" onsubmit="event.preventDefault(); alert('Demo form. Connect this to email, WhatsApp or Google Calendar before publishing.');">
+      <div><label for="name">Your name</label><input id="name" placeholder="Full name" required></div>
+      <div><label for="phone">Phone</label><input id="phone" placeholder="+91" required></div>
+      <div><label for="when">Preferred day and time</label><input id="when" placeholder="e.g. Saturday, 6 pm"></div>
+      <div><label for="msg">Anything we should know?</label><textarea id="msg" rows="3" placeholder="Group size, occasion, anything else"></textarea></div>
+      <button type="submit">Ask about the menu</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><strong>CAFE BAFROST</strong> &middot; Hinjawadi, Pune &middot; <a href="tel:+919325852152">+91 93258 52152</a></p>
+    <p class="demo-note">Free demo website prepared for CAFE BAFROST. Built only from publicly listed details.</p>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/919325852152?text=Hi%20CAFE%20BAFROST%2C%20I%20found%20your%20listing%20on%20Google%20and%20would%20like%20to%20ask%20about%20your%20menu.">WhatsApp us</a>
+</body>
+</html>
