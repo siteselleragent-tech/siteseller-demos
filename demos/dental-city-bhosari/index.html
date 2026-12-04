@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dental City Multispeciality Dental Clinic | Multi-speciality dental care in Bhosari</title>
+<meta name="description" content="Dental City Multispeciality Dental Clinic in Bhosari, Pune. Multi-speciality dental care in Bhosari">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#14201c; --muted:#5d6b64; --paper:#fbfaf7; --card:#ffffff;
+  --accent:#0f6d63; --accent-soft:#e3f1ee; --line:#e6e3db;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.15;letter-spacing:-.01em}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.demo-bar{background:var(--ink);color:#f4f2ec;font-size:12.5px;letter-spacing:.04em;text-align:center;padding:9px 16px}
+.demo-bar b{color:#fff}
+header{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.brand{font-family:'Fraunces',serif;font-size:19px;font-weight:600}
+.brand span{display:block;font-family:'Inter';font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.nav-links{display:flex;gap:22px;font-size:14px;color:var(--muted)}
+.nav-links a:hover{color:var(--accent)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-size:14px;font-weight:500;border:1px solid transparent;transition:.2s}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{filter:brightness(.94);transform:translateY(-1px)}
+.btn-ghost{border-color:var(--line);background:#fff;color:var(--ink)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.hero{position:relative;overflow:hidden;padding:76px 0 64px;background:linear-gradient(180deg,var(--accent-soft) 0%,var(--paper) 78%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:52px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:18px}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--accent)}
+h1{font-size:clamp(38px,5.2vw,60px);margin-bottom:18px}
+.lede{font-size:17px;color:var(--muted);max-width:46ch;margin-bottom:28px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.rating{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--muted)}
+.stars{color:#d99b2b;letter-spacing:2px}
+.rating b{color:var(--ink)}
+.hero-card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 24px 60px -32px rgba(20,32,28,.35)}
+.hero-card h3{font-size:18px;margin-bottom:14px}
+.info-row{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.info-row:last-child{border-bottom:0}
+.info-row span:first-child{min-width:70px;color:var(--muted);font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding-top:2px}
+section{padding:78px 0}
+.sec-head{max-width:60ch;margin-bottom:38px}
+.sec-head h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:12px}
+.sec-head p{color:var(--muted)}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;transition:.22s}
+.svc:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 20px 40px -28px rgba(20,32,28,.4)}
+.svc .num{font-family:'Fraunces',serif;font-size:13px;color:var(--accent);letter-spacing:.1em;margin-bottom:10px}
+.svc h3{font-size:19px;margin-bottom:8px}
+.svc p{font-size:14.5px;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.shot{aspect-ratio:4/3;border-radius:16px;border:1px solid var(--line);background:linear-gradient(135deg,var(--accent-soft),#fff 70%);display:flex;align-items:flex-end;padding:14px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.shot:first-child{grid-column:span 2;aspect-ratio:auto}
+.reviews{background:var(--ink);color:#f2efe8;border-radius:24px;padding:44px;display:grid;grid-template-columns:auto 1fr;gap:38px;align-items:center}
+.big-score{font-family:'Fraunces',serif;font-size:64px;line-height:1}
+.reviews .stars{font-size:20px;margin:6px 0 4px}
+.reviews p{color:#c3c8c3;font-size:14.5px;max-width:52ch}
+.reviews small{display:block;margin-top:10px;color:#8f9791;font-size:12.5px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.contact-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px}
+label{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px}
+input,textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:14.5px;background:#fff}
+input:focus,textarea:focus{outline:2px solid var(--accent-soft);border-color:var(--accent)}
+button{width:100%;margin-top:18px;padding:13px;border:0;border-radius:10px;background:var(--accent);color:#fff;font-size:15px;font-weight:500;cursor:pointer}
+button:hover{filter:brightness(.94)}
+.wa{position:fixed;right:20px;bottom:20px;z-index:30;display:inline-flex;align-items:center;gap:10px;background:#1f8a4c;color:#fff;padding:14px 20px;border-radius:999px;font-size:14.5px;font-weight:500;box-shadow:0 16px 34px -14px rgba(31,138,76,.7)}
+.wa:hover{transform:translateY(-2px)}
+footer{background:#0f1815;color:#a9b2ac;padding:52px 0 34px;font-size:14px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px;margin-bottom:32px}
+footer h4{color:#fff;font-family:'Fraunces',serif;font-size:17px;margin-bottom:12px;font-weight:600}
+footer a:hover{color:#fff}
+.foot-note{border-top:1px solid #253029;padding-top:20px;font-size:12.5px;color:#7f8983;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:860px){
+  .hero-grid,.split,.reviews{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr 1fr}
+  .shot:first-child{grid-column:span 2}
+  .nav-links{display:none}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:56px 0}
+}
+</style>
+</head>
+<body>
+<div class="demo-bar">Free demo website built for <b>Dental City Multispeciality Dental Clinic</b> — not yet live. Reply to claim it.</div>
+
+<header>
+  <div class="wrap nav">
+    <div class="brand">Dental City Multispeciality Dental Clinic<span>Bhosari · Pune</span></div>
+    <nav class="nav-links">
+      <a href="#services">Treatments</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-primary" href="tel:+918080994031">Call +91 80809 94031</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Bhosari · Pimpri-Chinchwad</div>
+      <h1>A calmer, clearer way to look after your smile.</h1>
+      <p class="lede">Multi-speciality dental care on Pune-Nashik Highway, Bhosari. Walk-ins and appointments, from routine check-ups to full smile work.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://wa.me/918080994031?text=Hi Dental City, I saw the free demo website built for your clinic. Can I ask about it?">WhatsApp us</a>
+        <a class="btn btn-ghost" href="tel:+918080994031">Call +91 80809 94031</a>
+      </div>
+      <div class="rating"><span class="stars">★★★★★</span><b>5.0</b> · 270 Google reviews</div>
+    </div>
+    <aside class="hero-card">
+      <h3>Clinic details</h3>
+      <div class="info-row"><span>Address</span><span>1st Floor, Vitthal Arcade, Chandani Chowk, Pune-Nashik Highway, beside Maghdoot Hotel, opposite Baramati Bank, Gavhanevasti, Bhosari, Pune 411039</span></div>
+      <div class="info-row"><span>Phone</span><span>+91 80809 94031</span></div>
+      <div class="info-row"><span>Hours</span><span>Closes 9 PM · call to confirm today's hours</span></div>
+      <div class="info-row"><span>Area</span><span>Bhosari, Pune</span></div>
+    </aside>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Everything under one roof</h2>
+      <p>A multi-speciality clinic means most treatment stays in-house, with fewer referrals and fewer trips across town. Confirm availability and pricing by phone.</p>
+    </div>
+    <div class="services"><div class="svc"><div class="num">01</div><h3>Check-ups &amp; cleaning</h3><p>Routine examination, scaling and polishing to keep problems small.</p></div><div class="svc"><div class="num">02</div><h3>Fillings &amp; root canals</h3><p>Tooth-coloured fillings and root canal treatment for painful or damaged teeth.</p></div><div class="svc"><div class="num">03</div><h3>Crowns &amp; bridges</h3><p>Caps and bridges to rebuild broken or missing teeth.</p></div><div class="svc"><div class="num">04</div><h3>Dental implants</h3><p>Replacement for missing teeth fixed into the jaw.</p></div><div class="svc"><div class="num">05</div><h3>Braces &amp; aligners</h3><p>Straightening options for teenagers and adults.</p></div><div class="svc"><div class="num">06</div><h3>Teeth whitening</h3><p>Professional whitening done in the clinic.</p></div></div>
+  </div>
+</section>
+
+<section id="gallery" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Gallery</h2>
+      <p>Photo slots ready for your own pictures — swap these in and the page is done.</p>
+    </div>
+    <div class="gallery"><div class="shot">Clinic exterior</div><div class="shot">Reception</div><div class="shot">Treatment room</div><div class="shot">Waiting area</div><div class="shot">Equipment</div></div>
+  </div>
+</section>
+
+<section id="reviews" style="padding-top:0">
+  <div class="wrap">
+    <div class="reviews">
+      <div>
+        <div class="big-score">5.0</div>
+        <div class="stars">★★★★★</div>
+        <div style="font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#9aa39d">Google rating</div>
+      </div>
+      <div>
+        <h2 style="font-size:26px;color:#fff;margin-bottom:10px">Rated by 270 people on Google</h2>
+        <p>No reviews were written for this demo — the score above is your real Google rating. Once this site is live, your Google reviews can be pulled in automatically and shown right here.</p>
+        <small>Rating shown as listed on Google Maps on 4 December 2026.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+  <div class="wrap split">
+    <div>
+      <div class="sec-head" style="margin-bottom:20px">
+        <h2>Book a visit</h2>
+        <p>Call the clinic directly, or send a request and the team will call you back.</p>
+      </div>
+      <div class="info-row"><span>Address</span><span>1st Floor, Vitthal Arcade, Chandani Chowk, Pune-Nashik Highway, beside Maghdoot Hotel, opposite Baramati Bank, Gavhanevasti, Bhosari, Pune 411039</span></div>
+      <div class="info-row"><span>Phone</span><span><a href="tel:+918080994031">+91 80809 94031</a></span></div>
+      <div class="info-row"><span>Hours</span><span>Closes 9 PM · call to confirm today's hours</span></div>
+      <div class="info-row"><span>Maps</span><span><a href="https://www.google.com/maps/search/?api=1&query=Dental+City+Multispeciality+Dental+Clinic+Bhosari+Pune" target="_blank" rel="noopener" style="color:#0f6d63">Open in Google Maps</a></span></div>
+    </div>
+    <form class="contact-card" onsubmit="event.preventDefault();this.querySelector('button').textContent='Thanks! We will call you back.';this.reset();">
+      <h3 style="font-size:20px;margin-bottom:4px">Request an appointment</h3>
+      <p style="font-size:13.5px;color:var(--muted)">Demo form — connects to your phone or email once the site goes live.</p>
+      <label for="n">Your name</label>
+      <input id="n" required placeholder="Name">
+      <label for="p">Phone</label>
+      <input id="p" required placeholder="Mobile number" inputmode="tel">
+      <label for="m">Message</label>
+      <textarea id="m" rows="3" placeholder="Preferred day and time"></textarea>
+      <button type="submit">Request appointment</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>Dental City Multispeciality Dental Clinic</h4>
+        <p>1st Floor, Vitthal Arcade, Chandani Chowk, Pune-Nashik Highway, beside Maghdoot Hotel, opposite Baramati Bank, Gavhanevasti, Bhosari, Pune 411039</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><a href="tel:+918080994031">+91 80809 94031</a></p>
+        <p>Closes 9 PM · call to confirm today's hours</p>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <p><a href="#services">Treatments</a></p>
+        <p><a href="#gallery">Gallery</a></p>
+        <p><a href="#contact">Contact</a></p>
+      </div>
+    </div>
+    <div class="foot-note">
+      <span>Demo preview prepared by SiteSeller Agent for Dental City Multispeciality Dental Clinic. All details taken from the business's public Google listing.</span>
+      <span>&copy; 2026 Dental City Multispeciality Dental Clinic</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/918080994031?text=Hi Dental City, I saw the free demo website built for your clinic. Can I ask about it?">WhatsApp</a>
+</body>
+</html>
