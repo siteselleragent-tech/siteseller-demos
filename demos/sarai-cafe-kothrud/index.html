@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sarai Café — Karve Road, Kothrud | neighbourhood cafe one-pager</title>
+<meta name="description" content="Sarai Café, Vikram Heights, Karve Road, Kothrud. 5.0-rated cafe with 76 Google reviews.">
+<style>
+:root{--bg:#faf6f0;--surface:#fff;--ink:#241f1a;--muted:#776a5f;--accent:#8a5a3b;--accent2:#c98b5e;--line:#ecdfd2;--r:16px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:50;background:rgba(250,246,240,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.brand{font-weight:700;letter-spacing:-.02em;font-size:1.05rem}
+.brand span{display:block;font-size:.68rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.links{display:flex;gap:26px;font-size:.9rem;color:var(--muted)}
+.links a:hover{color:var(--accent)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:600;font-size:.9rem;transition:.2s;border:1px solid transparent}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent2);transform:translateY(-1px)}
+.btn-ghost{border-color:var(--line);background:var(--surface)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.hero{padding:76px 0 64px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:18px}
+h1{font-size:clamp(2.3rem,5vw,3.6rem);line-height:1.05;letter-spacing:-.03em;font-weight:800;margin-bottom:20px}
+h1 em{font-style:normal;color:var(--accent)}
+.lede{font-size:1.08rem;color:var(--muted);max-width:46ch;margin-bottom:30px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+.rating{display:flex;align-items:center;gap:12px;font-size:.9rem;color:var(--muted)}
+.stars{color:#e2a53c;letter-spacing:2px;font-size:1rem}
+.hero-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:30px;box-shadow:0 24px 60px -30px rgba(0,0,0,.25)}
+.hero-card h3{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:16px;font-weight:700}
+.hours-row{display:flex;justify-content:space-between;font-size:.92rem;padding:9px 0;border-bottom:1px dashed var(--line)}
+.hours-row:last-child{border-bottom:0}
+.hours-row strong{font-weight:600}
+.hero-card .addr{margin-top:18px;font-size:.9rem;color:var(--muted);display:flex;gap:10px}
+section{padding:72px 0}
+.sec-head{max-width:60ch;margin-bottom:44px}
+.sec-head .eyebrow{margin-bottom:12px}
+h2{font-size:clamp(1.6rem,3vw,2.2rem);letter-spacing:-.02em;font-weight:750;margin-bottom:14px}
+.sec-head p{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.card .ico{width:40px;height:40px;border-radius:11px;background:var(--accent);opacity:.12;margin-bottom:16px}
+.card h4{font-size:1.02rem;margin-bottom:8px;letter-spacing:-.01em}
+.card p{font-size:.92rem;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tile{border-radius:var(--r);min-height:190px;padding:22px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;position:relative;overflow:hidden}
+.tile:before{content:"";position:absolute;inset:0;background:linear-gradient(150deg,var(--accent),var(--accent2));opacity:.92}
+.tile:nth-child(2n):before{background:linear-gradient(150deg,var(--accent2),var(--accent))}
+.tile:nth-child(3n):before{background:linear-gradient(210deg,var(--accent),#2b2320)}
+.tile b,.tile small{position:relative;z-index:1}
+.tile b{font-size:1.05rem;letter-spacing:-.01em}
+.tile small{font-size:.78rem;opacity:.85;letter-spacing:.06em;text-transform:uppercase}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.quote{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;gap:14px}
+.quote p{font-size:.98rem}
+.quote .who{display:flex;align-items:center;gap:10px;font-size:.84rem;color:var(--muted);margin-top:auto}
+.avatar{width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.8rem}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.contact-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:32px}
+label{display:block;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700;margin:16px 0 6px}
+input,textarea,select{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:.94rem;background:var(--bg);color:var(--ink)}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--accent);outline-offset:1px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .btn{width:100%;justify-content:center;margin-top:22px;cursor:pointer}
+.mapbox{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:32px;display:flex;flex-direction:column;gap:18px}
+.mapbox .line{display:flex;gap:12px;font-size:.94rem}
+.mapbox .line span:first-child{color:var(--accent);font-weight:700}
+footer{border-top:1px solid var(--line);padding:38px 0;font-size:.84rem;color:var(--muted)}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.wa{position:fixed;right:20px;bottom:20px;z-index:60;background:#25D366;color:#fff;padding:14px 20px;border-radius:999px;font-weight:700;font-size:.9rem;box-shadow:0 12px 30px -8px rgba(37,211,102,.6);display:flex;align-items:center;gap:9px}
+.wa:hover{transform:translateY(-2px)}
+@media(max-width:860px){.hero-grid,.split{grid-template-columns:1fr;gap:36px}.links{display:none}.gallery{grid-template-columns:1fr 1fr}.hero{padding:52px 0 40px}section{padding:56px 0}}
+@media(max-width:560px){.gallery{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand">Sarai Café<span>Karve Road, Kothrud</span></div>
+    <nav class="links">
+      <a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a>
+    </nav>
+    <a class="btn btn-primary" href="tel:+918087675291">Call now</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Kothrud &middot; small cafe, big coffee</div>
+      <h1>A tiny Karve Road cafe<br>with a <em>5.0</em> rating.</h1>
+      <p class="lede">Seventy-six reviews, five stars, no misses. Burgers, wood-fired-style pizzas and coffee art people photograph before they drink.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#visit">Book a table</a>
+        <a class="btn btn-ghost" href="https://wa.me/918087675291?text=Hi%20Sarai%20Cafe%2C%20I%27d%20like%20to%20book%20a%20table">WhatsApp us</a>
+      </div>
+      <div class="rating"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span><strong>5.0</strong> on Google &middot; 76 reviews</span></div>
+    </div>
+    <div class="hero-card">
+      <h3>Opening hours</h3>
+      <div class="hours-row"><span>Monday &ndash; Sunday</span><strong>10:00 AM &ndash; 11:00 PM</strong></div>
+      <div class="addr"><span>&#9679;</span><span>Shop No. 2, Vikram Heights, Karve Road, opposite Rahul Nagar, Paschimanagari, Kothrud, Pune 411038</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">What we serve</div>
+      <h2>Small menu, sharp execution</h2>
+      <p>Everything on the list earns its place: burgers, cheese fries, pizzas and a coffee bar that takes latte art seriously.</p>
+    </div>
+    <div class="cards"><div class="card"><div class="ico"></div><h4>Tandoori Rush Burger</h4><p>The burger the regulars name. Also available as a paneer burger for the vegetarian table.</p></div><div class="card"><div class="ico"></div><h4>Pizzas</h4><p>Peppy Paneer and thin-crust classics, ordered by the table and shared.</p></div><div class="card"><div class="ico"></div><h4>Iced Caramel Macchiato</h4><p>The drink regulars describe as their reason for coming back, alongside a proper affogato.</p></div><div class="card"><div class="ico"></div><h4>Coffee art</h4><p>Latte and hot chocolate served with art on top. Photographed more than any other item here.</p></div></div>
+  </div>
+</section>
+
+<section id="gallery" style="background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Gallery</div>
+      <h2>What guests keep coming back for</h2>
+      <p>Dishes and drinks that come up again and again in the reviews.</p>
+    </div>
+    <div class="gallery"><div class="tile"><small>Signature</small><b>Tandoori Rush Burger</b></div><div class="tile"><small>Coffee</small><b>Iced caramel macchiato</b></div><div class="tile"><small>Pizza</small><b>Peppy paneer</b></div><div class="tile"><small>Sides</small><b>Cheese fries</b></div><div class="tile"><small>Dessert</small><b>Affogato</b></div><div class="tile"><small>Winter</small><b>Salted caramel hot chocolate</b></div></div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Guest reviews</div>
+      <h2>5.0 stars from 76 Google reviews</h2>
+      <p>Every review currently on the listing sits at five stars. A sample:</p>
+    </div>
+    <div class="quotes"><div class="quote"><p>&ldquo;The atmosphere and ambience are amazing, creating a perfect place to relax and enjoy a coffee. I absolutely loved the beautiful coffee art. It looked as good as it tasted.&rdquo;</p><div class="who"><span class="avatar">J</span>Jitendra Shahade &middot; Google review</div></div><div class="quote"><p>&ldquo;Best place for coffee lovers. Tasty food &mdash; must try tandoori rush burger or salted caramel hot chocolate and affogato.&rdquo;</p><div class="who"><span class="avatar">A</span>Aakash Ingwale &middot; Google review</div></div><div class="quote"><p>&ldquo;The food was delicious, the ambience was cozy and welcoming, and the staff was super friendly and polite.&rdquo;</p><div class="who"><span class="avatar">A</span>Anjali Dubey &middot; Google review</div></div></div>
+  </div>
+</section>
+
+<section id="visit" style="background:var(--surface);border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Visit us</div>
+      <h2>Opposite Rahul Nagar, Karve Road</h2>
+      <p>Small room, so weekend evenings fill up. Send a message and we will hold a table.</p>
+    </div>
+    <div class="split">
+      <div class="contact-card">
+        <h4 style="margin-bottom:6px">Request a table</h4>
+        <p style="font-size:.9rem;color:var(--muted)">Tell us when you are coming and we will reply on WhatsApp.</p>
+        <form id="booking">
+          <label for="n">Your name</label>
+          <input id="n" required placeholder="Full name">
+          <div class="row2">
+            <div><label for="p">Phone</label><input id="p" required placeholder="+91"></div>
+            <div><label for="d">Preferred date</label><input id="d" type="date"></div>
+          </div>
+          <div class="row2">
+            <div><label for="t">Time</label><input id="t" type="time"></div>
+            <div><label for="g">Guests</label><input id="g" placeholder="3"></div>
+          </div>
+          <label for="m">Anything else</label>
+          <textarea id="m" rows="3" placeholder="Anniversary, quiet corner, cake cutting..."></textarea>
+          <button class="btn btn-primary" type="submit">Send on WhatsApp</button>
+        </form>
+      </div>
+      <div class="mapbox">
+        <div class="line"><span>&#9679;</span><span><strong>Address</strong><br>Shop No. 2, Vikram Heights, Karve Road, opposite Rahul Nagar, Paschimanagari, Kothrud, Pune 411038</span></div>
+        <div class="line"><span>&#9679;</span><span><strong>Phone</strong><br><a href="tel:+918087675291">+91 80876 75291</a></span></div>
+        <div class="line"><span>&#9679;</span><span><strong>Hours</strong><br>Every day, 10:00 AM &ndash; 11:00 PM</span></div>
+        <div class="line"><span>&#9679;</span><span><strong>Google rating</strong><br>5.0 stars from 76 reviews</span></div>
+        <a class="btn btn-ghost" style="justify-content:center;margin-top:6px" href="https://www.google.com/maps/search/?api=1&query=Sarai+Cafe+Karve+Road+Kothrud+Pune" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div><strong>Sarai Café</strong> &middot; Vikram Heights, Karve Road, Kothrud</div>
+    <div>Sample website preview. Details taken from the business's public Google listing and guest reviews on 5 December 2026.</div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/918087675291?text=Hi%20Sarai%20Cafe%2C%20I%27d%20like%20to%20book%20a%20table">&#128172; WhatsApp</a>
+
+<script>
+document.getElementById('booking').addEventListener('submit',function(e){
+  e.preventDefault();
+  var g=function(id){return document.getElementById(id).value||''};
+  var msg=''+encodeURIComponent(
+    'Name: '+g('n')+'%0APhone: '+g('p')+'%0ADate: '+g('d')+'%0ATime: '+g('t')+'%0A'+'Guests: '+g('g')+'%0ANotes: '+g('m'));
+  window.open('https://wa.me/918087675291?text='+msg,'_blank');
+});
+</script>
+</body>
+</html>
